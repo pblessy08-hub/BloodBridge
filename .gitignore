@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+*.pem
+*.key
+*.crt
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+data/
+*.log

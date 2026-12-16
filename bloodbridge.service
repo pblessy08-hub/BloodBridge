@@ -1,0 +1,16 @@
+[Unit]
+Description=BloodBridge Flask Gunicorn Application
+After=network.target
+
+[Service]
+Type=simple
+User=bloodbridge
+Group=bloodbridge
+WorkingDirectory=/opt/bloodbridge
+EnvironmentFile=/opt/bloodbridge/.env
+ExecStart=/opt/bloodbridge/venv/bin/gunicorn --workers 3 --bind 127.0.0.1:8000 --access-logfile - --error-logfile - app:app
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
